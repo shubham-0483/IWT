@@ -1,0 +1,70 @@
+body 
+{
+    margin: 0;
+    display: flex;
+    height: 100vh;
+    justify-content: center;
+    align-items: center;
+    background-color: #222;
+}
+
+.cube{
+    position: relative;
+    width: 150px;
+    height: 150px;
+    transform-style: preserve-3d;
+    animation: rotate 5s infinite linear;
+}
+.cube :hover{
+    z-index: 200px;
+}
+
+.face{
+    position: absolute;
+    width: 150px;
+    height: 150px;
+    background: rgba(255, 255, 255, 0.1);
+    border: 2px solid #fff;
+    text-align: center;
+    line-height: 150px;
+    font-size: 20px;
+    color: #fff;
+
+}
+
+.front{
+    transform:translateZ(75px);
+    background: red;
+}
+
+.back{
+    transform:rotateY(180deg) translateZ(75px);
+    background: blue;
+}
+
+.right{
+    transform:rotateY(90deg) translateZ(75px);
+    background: green;
+    
+}
+
+.left{
+    transform:rotateY(-90deg) translateZ(75px);
+    background: yellow;
+}
+
+.top{
+    transform:rotateX(90deg) translateZ(75px);
+    background: orange;
+}
+
+.bottom{
+    transform:rotateX(-90deg) translateZ(75px);
+    background: purple;
+}
+
+
+@keyframes rotate {
+    from{transform: rotateX(0deg) rotateY(0deg);}
+    to{transform: rotateX(360deg) rotateY(360deg);}
+}

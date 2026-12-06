@@ -1,0 +1,9 @@
+p::first-line {
+    color: blue;
+    font-weight: bold;
+}
+
+p::selection {
+    background-color: yellow;
+    color: black;
+}

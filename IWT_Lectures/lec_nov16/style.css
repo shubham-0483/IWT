@@ -1,0 +1,16 @@
+.box {
+    transition-property: color, background-color, width;
+    transition-duration: 2s;
+    /* transition-timing-function: ease-out; */
+    transition-timing-function: ease-in;
+    color: #000000;
+
+    background-color: 
+    #bced91; width:  25em;
+}
+
+.box:hover {
+color: #FFFFFF;
+background-color: #4f94e2;
+width: 28em;
+}

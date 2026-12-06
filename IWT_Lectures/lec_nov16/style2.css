@@ -1,0 +1,19 @@
+.container{
+    perspective: 500px;
+    margin: 50px;
+}
+
+.box{
+    width: 150px;
+    height: 100px;
+    background-color: teal;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 1s;
+}
+
+.box:hover{
+    transform: rotateY(45deg);
+} 

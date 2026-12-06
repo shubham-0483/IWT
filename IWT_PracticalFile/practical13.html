@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Product Cards</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            padding: 20px;
+            font-family: Arial, sans-serif;
+            background-color: #f2f4f8;
+        }
+
+        h1 {
+            text-align: center;
+            color: navy;
+        }
+
+        .container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+            margin-top: 30px;
+        }
+
+        .card {
+            width: 250px;
+            height: 450px;
+            background-color: white;
+            border: 2px solid #ccc;
+            border-radius: 10px;
+            padding: 20px;
+            margin: 10px;
+            text-align: center;
+        }
+
+        .card img {
+            width: 100%;
+            height: 230px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        .card h2 {
+            color: #17365d;
+        }
+
+        .card p {
+            color: #555;
+            line-height: 1.5;
+        }
+
+        .price {
+            font-size: 20px;
+            font-weight: bold;
+            color: green;
+        }
+
+        button {
+            background-color: navy;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: royalblue;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h1>Our Products</h1>
+
+    <div class="container">
+
+        <div class="card">
+            <img src="earphones.jpg"
+                alt="Wired headphones">
+
+            <h2>Headphones</h2>
+
+            <p>High-quality wired headphones
+                with excellent sound.</p>
+
+            <p class="price">₹2,999</p>
+
+            <button type="button">Buy Now</button>
+        </div>
+
+        <div class="card">
+            <img src="watch.jpg"
+                alt="Stylish wrist watch">
+
+            <h2>Smart Watch</h2>
+
+            <p>Modern smartwatch with fitness
+                tracking features.</p>
+
+            <p class="price">₹2,499</p>
+
+            <button type="button">Buy Now</button>
+        </div>
+
+        <div class="card">
+            <img src="camera.jpg"
+                alt="Digital camera">
+
+            <h2>Camera</h2>
+
+            <p>Capture beautiful moments with
+                this digital camera.</p>
+
+            <p class="price">₹5,999</p>
+
+            <button type="button">Buy Now</button>
+        </div>
+
+    </div>
+
+</body>
+</html>

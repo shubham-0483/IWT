@@ -1,0 +1,223 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #eef2f7;
+            margin: 0;
+            padding: 20px;
+        }
+
+        header {
+            background-color: #173b68;
+            color: white;
+            text-align: center;
+            padding: 25px;
+            border-radius: 10px;
+        }
+
+        .container {
+            max-width: 650px;
+            background-color: white;
+            margin: 25px auto;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 3px 12px #cccccc;
+        }
+
+        h2 {
+            color: #173b68;
+            text-align: center;
+        }
+
+        label {
+            display: block;
+            margin-top: 15px;
+            margin-bottom: 7px;
+            font-weight: bold;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 11px;
+            border: 1px solid #bbbbbb;
+            border-radius: 5px;
+            box-sizing: border-box;
+            font-size: 15px;
+        }
+
+        .option {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            margin: 8px 15px 8px 0;
+        }
+
+        .option input {
+            width: auto;
+        }
+
+        .option label {
+            margin: 0;
+            font-weight: normal;
+        }
+
+        textarea {
+            resize: vertical;
+        }
+
+        button {
+            padding: 12px 22px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 15px;
+            margin: 15px 8px 0 0;
+        }
+
+        .submit {
+            background-color: #173b68;
+            color: white;
+        }
+
+        .reset {
+            background-color: #dddddd;
+            color: #333333;
+        }
+
+        button:hover {
+            opacity: 0.85;
+        }
+
+        footer {
+            text-align: center;
+            color: #555555;
+            padding: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>Chitkara University</h1>
+        <p>Student Registration Portal</p>
+    </header>
+
+    <!-- Registration Form -->
+    <div class="container">
+
+        <h2>Student Registration Form</h2>
+
+        <form action="#" method="post">
+
+            <!-- Text Fields -->
+            <label for="name">Full Name:</label>
+            <input type="text" id="name" name="fullname"
+                placeholder="Enter your full name">
+
+            <label for="email">Email Address:</label>
+            <input type="email" id="email" name="email"
+                placeholder="Enter your email">
+
+            <label for="phone">Mobile Number:</label>
+            <input type="tel" id="phone" name="phone"
+                placeholder="Enter your mobile number">
+
+            <!-- Password Field -->
+            <label for="password">Password:</label>
+            <input type="password" id="password"
+                name="password" placeholder="Enter password">
+
+            <!-- Radio Buttons -->
+            <label>Gender:</label>
+
+            <div class="option">
+                <input type="radio" id="male"
+                    name="gender" value="Male">
+                <label for="male">Male</label>
+            </div>
+
+            <div class="option">
+                <input type="radio" id="female"
+                    name="gender" value="Female">
+                <label for="female">Female</label>
+            </div>
+
+            <div class="option">
+                <input type="radio" id="other"
+                    name="gender" value="Other">
+                <label for="other">Other</label>
+            </div>
+
+            <!-- Dropdown List -->
+            <label for="course">Select Course:</label>
+
+            <select id="course" name="course">
+                <option value="">Choose your course</option>
+                <option value="BE CSE">B.E. Computer Science</option>
+                <option value="BE IT">B.E. Information Technology</option>
+                <option value="BE ECE">B.E. Electronics</option>
+                <option value="BBA">Bachelor of Business Administration</option>
+            </select>
+
+            <!-- Checkboxes -->
+            <label>Areas of Interest:</label>
+
+            <div class="option">
+                <input type="checkbox" id="coding"
+                    name="interest" value="Coding">
+                <label for="coding">Coding</label>
+            </div>
+
+            <div class="option">
+                <input type="checkbox" id="sports"
+                    name="interest" value="Sports">
+                <label for="sports">Sports</label>
+            </div>
+
+            <div class="option">
+                <input type="checkbox" id="music"
+                    name="interest" value="Music">
+                <label for="music">Music</label>
+            </div>
+
+            <div class="option">
+                <input type="checkbox" id="design"
+                    name="interest" value="Design">
+                <label for="design">Design</label>
+            </div>
+
+            <!-- Text Area -->
+            <label for="address">Address:</label>
+
+            <textarea id="address" name="address"
+                rows="4" placeholder="Enter your address"></textarea>
+
+            <!-- Buttons -->
+            <button type="submit" class="submit">
+                Register
+            </button>
+
+            <button type="reset" class="reset">
+                Reset
+            </button>
+
+        </form>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Chitkara University | Student Portal</p>
+    </footer>
+
+</body>
+</html>

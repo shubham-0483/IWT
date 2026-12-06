@@ -1,0 +1,62 @@
+/* Element Selector */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f2f4f8;
+    color: #333;
+}
+
+/* Header Styling */
+header {
+    background-color: navy;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+/* Class Selector */
+.external {
+    color: purple;
+    background-color: #e6e6fa;
+    padding: 15px;
+    font-size: 18px;
+}
+
+/* Typography */
+.typography {
+    font-family: Georgia, serif;
+    font-size: 22px;
+    text-align: justify;
+    line-height: 1.6;
+    letter-spacing: 1px;
+}
+
+/* Section Styling */
+section {
+    background-color: white;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+/* Button Styling */
+button {
+    background-color: navy;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background-color: royalblue;
+}
+
+/* Footer */
+footer {
+    background-color: navy;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}

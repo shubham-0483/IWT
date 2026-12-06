@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Pseudo-Classes and Pseudo-Elements</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f5f9;
+            margin: 0;
+            padding: 30px;
+        }
+
+        .container {
+            max-width: 650px;
+            margin: auto;
+            background-color: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+
+        h1 {
+            text-align: center;
+            color: #183153;
+        }
+
+        /* Pseudo-element: adds decorative content before heading */
+        h1::before {
+            content: "★ ";
+            color: orange;
+        }
+
+        /* Pseudo-element: adds decorative content after heading */
+        h1::after {
+            content: " ★";
+            color: orange;
+        }
+
+        p {
+            color: #555;
+            line-height: 1.6;
+        }
+
+        /* Pseudo-class: changes button on hover */
+        button:hover {
+            background-color: #183153;
+            transform: scale(1.05);
+        }
+
+        button {
+            background-color: #2878d0;
+            color: white;
+            padding: 12px 22px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        /* Pseudo-class: styles input when selected */
+        input:focus {
+            outline: 2px solid #2878d0;
+            border-color: #2878d0;
+        }
+
+        input {
+            width: 100%;
+            padding: 12px;
+            margin: 10px 0 18px;
+            border: 1px solid #aaa;
+            border-radius: 5px;
+        }
+
+        /* Pseudo-class: styles the first list item */
+        li:first-child {
+            color: #2878d0;
+            font-weight: bold;
+        }
+
+        /* Pseudo-class: styles alternate list items */
+        li:nth-child(even) {
+            background-color: #eef4fb;
+        }
+
+        li {
+            padding: 10px;
+            margin: 5px 0;
+            border-radius: 5px;
+        }
+
+        /* Pseudo-element: adds content before every list item */
+        li::before {
+            content: "✓ ";
+            color: green;
+            font-weight: bold;
+        }
+
+        /* Pseudo-element: styles the first letter */
+        .description::first-letter {
+            font-size: 28px;
+            color: #2878d0;
+            font-weight: bold;
+        }
+
+        /* Pseudo-class: styles a link when hovered */
+        a:hover {
+            color: red;
+        }
+
+        a {
+            color: #2878d0;
+        }
+
+        .note::after {
+            content: " (Important)";
+            color: red;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>CSS Pseudo Selectors</h1>
+
+        <p class="description">
+            Pseudo-classes and pseudo-elements help us style specific
+            states and parts of HTML elements without adding extra HTML.
+        </p>
+
+        <h2>Student Information</h2>
+
+        <label for="student">Enter Your Name:</label>
+        <input type="text" id="student" placeholder="Your name">
+
+        <button>Submit</button>
+
+        <h2>My Skills</h2>
+
+        <ul>
+            <li>HTML5</li>
+            <li>CSS3</li>
+            <li>JavaScript</li>
+            <li>Bootstrap</li>
+        </ul>
+
+        <p class="note">Practice CSS selectors regularly.</p>
+
+        <p>
+            Visit
+            <a href="https://developer.mozilla.org/en-US/docs/Web/CSS/Pseudo-classes">
+                CSS Documentation
+            </a>
+            to learn more.
+        </p>
+
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Computer Science Department</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f1f4f9;
+            color: #333;
+        }
+
+        header {
+            background-color: #173b68;
+            color: white;
+            text-align: center;
+            padding: 30px;
+        }
+
+        nav {
+            background-color: #102b4c;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #ffc857;
+        }
+
+        .container {
+            display: flex;
+            gap: 20px;
+            padding: 20px;
+            flex-wrap: wrap;
+        }
+
+        section {
+            background-color: white;
+            padding: 20px;
+            flex: 3;
+            min-width: 280px;
+            border-radius: 10px;
+        }
+
+        article {
+            background-color: #eaf1fa;
+            padding: 15px;
+            margin: 15px 0;
+            border-left: 4px solid #173b68;
+            border-radius: 5px;
+        }
+
+        aside {
+            background-color: white;
+            padding: 20px;
+            flex: 1;
+            min-width: 200px;
+            border-radius: 10px;
+        }
+
+        h2 {
+            color: #173b68;
+        }
+
+        footer {
+            background-color: #173b68;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        @media (max-width: 600px) {
+            nav a {
+                display: block;
+                margin: 10px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>Computer Science and Engineering</h1>
+        <p>Chitkara University</p>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#courses">Courses</a>
+        <a href="#facilities">Facilities</a>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="container">
+
+        <!-- Main Section -->
+        <section id="home">
+
+            <h2 id="about">About Our Department</h2>
+
+            <p>
+                The Department of Computer Science and Engineering
+                provides quality education in computer science,
+                programming, software development, and modern
+                technologies.
+            </p>
+
+            <article>
+                <h2>Our Vision</h2>
+                <p>
+                    To develop skilled engineers with strong
+                    technical knowledge, creativity, and
+                    problem-solving abilities.
+                </p>
+            </article>
+
+            <article>
+                <h2>Our Mission</h2>
+                <p>
+                    To provide quality technical education and
+                    encourage innovation, research, and
+                    practical learning.
+                </p>
+            </article>
+
+            <article id="courses">
+                <h2>Our Courses</h2>
+                <ul>
+                    <li>Computer Programming</li>
+                    <li>Web Development</li>
+                    <li>Data Structures</li>
+                    <li>Database Management</li>
+                </ul>
+            </article>
+
+        </section>
+
+        <!-- Sidebar -->
+        <aside id="facilities">
+            <h2>Department Facilities</h2>
+
+            <ul>
+                <li>Computer Laboratories</li>
+                <li>Digital Library</li>
+                <li>Research Facilities</li>
+                <li>Smart Classrooms</li>
+                <li>Technical Workshops</li>
+            </ul>
+
+            <h2>Contact</h2>
+            <p>Email: cse@chitkara.edu.in</p>
+        </aside>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Chitkara University</p>
+        <p>Department of Computer Science and Engineering</p>
+    </footer>
+
+</body>
+</html>

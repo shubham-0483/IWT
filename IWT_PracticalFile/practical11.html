@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CSS Styling Demonstration</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style11.css">
+
+    <!-- Internal CSS -->
+    <style>
+        h2 {
+            color: darkblue;
+            text-align: center;
+        }
+
+        .internal {
+            background-color: lightyellow;
+            padding: 15px;
+            font-size: 18px;
+        }
+
+        #special {
+            color: darkgreen;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>CSS Styling Demonstration</h1>
+        <p>Learning Inline, Internal and External CSS</p>
+    </header>
+
+    <main>
+
+        <section>
+            <h2>1. Inline CSS</h2>
+
+            <p style="color: red; font-size: 20px;
+                      font-weight: bold;">
+                This paragraph uses Inline CSS.
+            </p>
+        </section>
+
+        <section>
+            <h2>2. Internal CSS</h2>
+
+            <p class="internal">
+                This paragraph is styled using Internal CSS.
+            </p>
+
+            <p id="special">
+                This text demonstrates ID selectors.
+            </p>
+        </section>
+
+        <section>
+            <h2>3. External CSS</h2>
+
+            <p class="external">
+                This paragraph is styled using External CSS.
+            </p>
+
+            <button>Learn More</button>
+        </section>
+
+        <section>
+            <h2>CSS Typography</h2>
+
+            <p class="typography">
+                CSS allows us to change font family,
+                font size, text alignment and spacing.
+            </p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Created for IWT Practical 11</p>
+    </footer>
+
+</body>
+</html>
